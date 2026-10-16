@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Global Tech CFP Feed</title>
+    <link>https://confs-cfp-aggregator.net</link>
+    <description>Latest Call for Papers announcements</description>
+    <item>
+      <title>Distributed Systems Forum 2026</title>
+      <link>https://dist-sys-forum.org</link>
+      <description>
+        Annual meeting on fault-tolerant systems, consensus protocols, and stream processing.
+        Dates: 2026-12-18 to 2026-12-20
+        Location: Berlin, Germany
+        Topics: Distributed Systems, High Throughput, Cloud, Reliability
+        CFP Deadline: 2026-11-25
+        CFP Portal: https://papercall.io/dist-sys-2026
+        Gold Sponsorship: $8,000. Silver Sponsorship: $4,000.
+      </description>
+    </item>
+  </channel>
+</rss>

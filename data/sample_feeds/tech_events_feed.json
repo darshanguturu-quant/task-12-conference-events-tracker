@@ -1,0 +1,137 @@
+[
+  {
+    "name": "CloudNative Con 2026",
+    "url": "https://cloudnativecon.io",
+    "location": {
+      "city": "Seattle",
+      "country": "USA",
+      "venue": "Seattle Convention Center",
+      "is_virtual": false
+    },
+    "topics": [
+      "Cloud",
+      "DevOps",
+      "Kubernetes",
+      "Distributed Systems"
+    ],
+    "event_type": "Conference",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-23",
+    "cfp": {
+      "cfp_url": "https://cloudnativecon.io/cfp",
+      "deadline": "2026-11-02",
+      "status": "OPEN",
+      "submission_format": "Technical talk proposal (45 minutes)"
+    },
+    "sponsorship_tiers": [
+      {
+        "tier_name": "Diamond",
+        "price_usd": 30000.0,
+        "perks": [
+          "Premier Booth",
+          "Keynote Intro"
+        ]
+      },
+      {
+        "tier_name": "Gold",
+        "price_usd": 15000.0,
+        "perks": [
+          "Exhibition Booth",
+          "4 Passes"
+        ]
+      },
+      {
+        "tier_name": "Silver",
+        "price_usd": 7500.0,
+        "perks": [
+          "Logo on Badge",
+          "2 Passes"
+        ]
+      }
+    ],
+    "sponsorship_deadline": "2026-11-10"
+  },
+  {
+    "name": "PyCon Global 2026",
+    "url": "https://pycon-global.org",
+    "location": {
+      "city": "Austin",
+      "country": "USA",
+      "venue": "Austin Convention Center",
+      "is_virtual": true
+    },
+    "topics": [
+      "Open Source",
+      "Python",
+      "Data",
+      "AI/ML"
+    ],
+    "event_type": "Conference",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-08",
+    "cfp": {
+      "cfp_url": "https://pycon-global.org/speak",
+      "deadline": "2026-11-15",
+      "status": "OPEN",
+      "submission_format": "Talk or Tutorial"
+    },
+    "sponsorship_tiers": [
+      {
+        "tier_name": "Patron",
+        "price_usd": 10000.0,
+        "perks": [
+          "Main Hall Banner",
+          "Job Board"
+        ]
+      },
+      {
+        "tier_name": "Supporter",
+        "price_usd": 3000.0,
+        "perks": [
+          "Logo on website"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "SecOps World Summit 2027",
+    "url": "https://secopsworld.com",
+    "location": {
+      "city": "London",
+      "country": "UK",
+      "venue": "ExCeL London",
+      "is_virtual": false
+    },
+    "topics": [
+      "Security",
+      "DevOps",
+      "Cloud",
+      "Zero Trust"
+    ],
+    "event_type": "Summit",
+    "start_date": "2027-02-15",
+    "end_date": "2027-02-18",
+    "cfp": {
+      "cfp_url": "https://secopsworld.com/cfp",
+      "deadline": "2026-12-20",
+      "status": "OPEN",
+      "submission_format": "Hands-on Workshop"
+    },
+    "sponsorship_tiers": [
+      {
+        "tier_name": "Gold",
+        "price_usd": 12000.0,
+        "perks": [
+          "Booth"
+        ]
+      },
+      {
+        "tier_name": "Silver",
+        "price_usd": 6000.0,
+        "perks": [
+          "Flyers in Swag Bag"
+        ]
+      }
+    ]
+  }
+]

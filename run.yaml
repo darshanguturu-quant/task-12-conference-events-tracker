@@ -4,16 +4,16 @@
 
 setup_commands:
   - "pip install -r requirements.txt"
-  # - add every other setup step here, in order (env vars, downloads, etc.)
 
 run_commands:
   - "python src/main.py --help"
-  # - the real command(s) that actually run your solution
+  - "python src/main.py seed-sample"
+  - "python src/main.py list-events"
+  - "python src/main.py reminders --export-md reports/reminders_digest.md --export-json reports/reminders.json"
+  - "python src/main.py autofill --event-id cloudnative-con-2026 --type cfp"
+  - "python src/main.py export-digest --export-md reports/conference_digest.md"
 
-test_commands: []
-  # optional -- commands that run your own tests/checks, if you have any
+test_commands:
+  - "pytest tests/ -v"
 
-notes: ""
-  # anything we should know before running this (e.g. "needs a GPU",
-  # "takes about 10 minutes", "expects a sample dataset already present
-  # under data/, see docs/ for where to get it")
+notes: "Autonomous Conference & Events Intelligence Pipeline with structured extraction into SQLite, proactive deadline countdowns, company profile autofill, and a mandatory Human-in-the-Loop (HITL) submission gate."

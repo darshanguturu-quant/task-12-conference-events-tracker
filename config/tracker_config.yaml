@@ -1,0 +1,20 @@
+# Conference Tracker Notification Horizons & Defaults
+notifications:
+  urgent_threshold_days: 7       # Less than 7 days remaining
+  approaching_threshold_days: 30 # Less than 30 days remaining
+
+defaults:
+  database_path: "data/events.db"
+  monitored_topics:
+    - "AI/ML"
+    - "Distributed Systems"
+    - "Cloud"
+    - "Security"
+    - "DevOps"
+    - "Open Source"
+  supported_event_types:
+    - "Conference"
+    - "Summit"
+    - "Workshop"
+    - "Hackathon"
+    - "Meetup"

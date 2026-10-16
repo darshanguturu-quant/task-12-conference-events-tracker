@@ -1,0 +1,84 @@
+# Corporate Knowledge Base for Conference Autofill & Proposals
+company:
+  name: "AIntropy Systems"
+  legal_name: "AIntropy Systems Inc."
+  website: "https://aintropy.ai"
+  domain: "aintropy.ai"
+  twitter: "@aintropy_ai"
+  linkedin: "https://linkedin.com/company/aintropy"
+  contact_email: "events@aintropy.ai"
+  phone: "+1-415-555-0199"
+  address: "500 Howard Street, Suite 400, San Francisco, CA 94105, USA"
+  mission: >
+    AIntropy Systems builds deterministic, verifiable multi-agent workflows and high-reliability
+    evaluation systems for mission-critical software engineering and enterprise infrastructure.
+  industry: "Artificial Intelligence / Enterprise Software"
+  company_size: "50-100 employees"
+
+speakers:
+  - id: "speaker-alice"
+    name: "Dr. Alice Chen"
+    title: "VP of AI Research"
+    email: "alice.chen@aintropy.ai"
+    bio: >
+      Dr. Alice Chen is VP of AI Research at AIntropy Systems. Previously a Senior Staff Researcher
+      at DeepMind, she has published over 25 papers on neural reasoning, LLM calibration, and agentic
+      tool usage. She holds a Ph.D. in Computer Science from Stanford University.
+    github: "alicechen-ai"
+    twitter: "@alice_chen_ai"
+    linkedin: "https://linkedin.com/in/alicechen-ai"
+    expertise_tags: ["AI/ML", "LLM Reasoning", "Agent Evaluation", "Safe AI"]
+
+  - id: "speaker-bob"
+    name: "Bob Martinez"
+    title: "Principal Distributed Systems Architect"
+    email: "bob.martinez@aintropy.ai"
+    bio: >
+      Bob Martinez is a Principal Systems Architect at AIntropy Systems focusing on ultra-low latency
+      event stream processing and resilient multi-agent execution engines. He is a maintainer of several
+      open-source distributed systems and a frequent technical speaker.
+    github: "bmartinez-sys"
+    twitter: "@bob_systems"
+    linkedin: "https://linkedin.com/in/bobmartinez-sys"
+    expertise_tags: ["Distributed Systems", "Cloud", "High Throughput", "Reliability"]
+
+talk_proposals:
+  - id: "talk-deterministic-agents"
+    title: "Taming Agent Hallucinations with Deterministic Sandboxes"
+    speaker_id: "speaker-alice"
+    category: "AI/ML"
+    abstract: >
+      Large Language Models are inherently probabilistic, yet enterprise applications demand deterministic
+      correctness. This talk explores architectural patterns combining cognitive LLM reasoning layers with
+      strict deterministic code execution sandboxes. We examine real-world case studies in automated finance,
+      legal clause extraction, and site reliability engineering where zero-math LLM rules and cryptographic
+      audit ledgers eliminated 100% of arithmetic and state hallucinations.
+    audience_level: "Intermediate to Advanced"
+    duration_minutes: 40
+    key_takeaways:
+      - How to enforce zero-math constraints on LLM pipelines.
+      - Architecting dual-layer agents (Cognitive reasoning + Deterministic action engine).
+      - Implementing append-only SHA-256 hash chains for verifiable audit compliance.
+
+  - id: "talk-scalable-agent-mesh"
+    title: "Architecting a Resilient Multi-Agent Mesh for Developer Workflows"
+    speaker_id: "speaker-bob"
+    category: "Distributed Systems"
+    abstract: >
+      As developer tooling transitions from single-shot assistants to coordinated multi-agent swarms,
+      distributed state synchronization and failure isolation become paramount. This session outlines the
+      design of a message-driven multi-agent mesh running isolated task workers across git worktrees and
+      local sandboxes, maintaining sub-100ms response latencies and zero cross-task contamination.
+    audience_level: "Advanced"
+    duration_minutes: 30
+    key_takeaways:
+      - Worktree isolation patterns for parallel agent workers.
+      - Idempotent execution contracts for autonomous grading bots.
+      - Asynchronous message passing and reactive wakeup mechanisms.
+
+sponsorship:
+  billing_contact: "finance@aintropy.ai"
+  preferred_tiers: ["Silver", "Gold", "Community"]
+  target_audience: ["Software Engineers", "AI Researchers", "Engineering Leaders"]
+  marketing_tagline: "Verifiable Autonomous Agents for Mission-Critical Engineering"
+  logo_url: "https://aintropy.ai/assets/logo.png"
